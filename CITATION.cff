@@ -5,6 +5,7 @@ type: software
 authors:
   - family-names: Meulien
     given-names: Quentin
+    middle-names: Guillaume
 version: 1.0.0
 date-released: "2026-12-18"
 license: MIT
