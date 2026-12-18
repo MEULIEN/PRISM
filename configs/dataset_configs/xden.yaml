@@ -1,0 +1,8 @@
+# XDen-1K (CC-BY-4.0): https://huggingface.co/datasets/zhangjxx/XDen-1K
+name: xden
+raw_dir: raw/xden1k                    # below the data root; holds metadata.json and dataset/<id>/
+files_per_object: [mesh.glb, ori_image.jpg, optimized_lac.nii.gz, dense_pc.ply, part_lac_density.json]
+has_photograph: true
+has_density_reference: true            # two-view X-ray reconstruction, one value per part
+mass_source: xray_reconstruction       # integral of the reconstructed field, not a weighed mass
+n_objects_used: 835

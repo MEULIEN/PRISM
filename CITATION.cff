@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "PRISM: mass, internal density field, centre of mass and inertia tensor of objects from a 3-D mesh and images"
+type: software
+authors:
+  - family-names: Meulien
+    given-names: Quentin
+version: 1.0.0
+date-released: "2026-12-18"
+license: MIT
+keywords:
+  - physical property estimation
+  - density field
+  - centre of mass
+  - inertia tensor
+  - mass estimation
+  - 3-D meshes

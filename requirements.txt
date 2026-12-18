@@ -1,0 +1,29 @@
+# Python 3.12. Versions the code was run with. Installation notes: README, "Dependency installation".
+
+# core: tests, mass model, tree field, physical properties, evaluation
+numpy==2.2.6
+scipy==1.13.1
+scikit-learn==1.5.2
+joblib==1.6.0
+trimesh==4.4.1
+pillow==10.4.0
+pyyaml==6.0.2
+pytest==8.4.2
+
+# neural field. The PyPI wheel for Linux is the CUDA 12.4 build; for a CPU-only build install
+# torch first:  pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+torch==2.5.1
+
+# scripts/visualize_density.py
+matplotlib==3.9.2
+
+# pre-processing of raw data (scripts/prepare_data.py)
+# stage "features": image encoders (sentencepiece and protobuf are needed by the SigLIP processor)
+transformers==4.57.1
+huggingface_hub==0.35.3
+sentencepiece==0.2.0
+protobuf==5.29.3
+# stage "render"; afterwards run:  pip install --upgrade PyOpenGL==3.1.9
+pyrender==0.1.45
+# stage "convert" of ALLSIDES
+usd-core==26.11

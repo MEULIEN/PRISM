@@ -1,0 +1,9 @@
+# YCB Object and Model Set (CC-BY-4.0): http://ycb-benchmarks.s3-website-us-east-1.amazonaws.com/
+name: ycb
+raw_dir: raw/ycb                       # below the data root; <object>/google_16k/...
+descriptor_mesh: google_16k/nontextured.ply   # mesh of the 16 mesh descriptors (original Z-up frame)
+masses_file: configs/dataset_configs/ycb_masses.json
+has_photograph: false
+has_density_reference: false
+mass_source: weighed
+n_objects_used: 48

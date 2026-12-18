@@ -1,0 +1,72 @@
+# Final PRISM pipeline. Paths are relative to the repository root unless absolute.
+# Data location: --data-root, or the environment variable PRISM_DATA, or a `data_root:` entry here.
+
+datasets: [xden, allsides, ycb]        # order of the dataset indicator of the mass model
+field_dataset: xden
+
+split:
+  file: configs/splits/object_folds.json
+  development_folds: [0, 1, 2]
+  confirmation_folds: [3, 4]
+seeds: [0, 1, 2]
+
+grid:
+  resolution: 64
+  margin_voxels: 4                     # pitch = longest extent / (resolution - margin)
+  surface_samples: 300000
+views:
+  size: 448
+  orbit_az: [0, 45, 90, 135, 180, 225, 270, 315]
+  orbit_el: [20, 40]
+  close_az: [30, 210]
+  close_el: 25
+  close_factor: 0.55
+  yfov_deg: 30
+  ambient: 0.35
+encoders:                              # Hugging Face ids or local directories of the models
+  siglip: google/siglip-so400m-patch14-384
+  dinov3: facebook/dinov3-vitl16-pretrain-lvd1689m     # gated model, see README
+  dino_image_size: 448
+appearance:
+  pca_components: 128
+  pca_samples_per_object: 300
+  pca_seed: 0
+
+field:
+  feature_groups: [geometry, appearance, descriptors, context, multiscale]
+  target_clip: 8.0
+  floor: 0.02
+  combine: geometric_mean              # the only supported value
+  members:
+    - name: tree_field
+      type: tree
+      voxels_per_object: 1000
+      weight_by_iou: true
+      boosting:
+        max_iter: 400
+        learning_rate: 0.06
+        max_leaf_nodes: 24
+        min_samples_leaf: 40
+        l2_regularization: 1.0
+    - name: neural_field
+      type: neural
+      hidden: [256, 256, 128]
+      lambda_com: 20.0
+      lambda_inertia: 3.0
+      epochs: 60
+      learning_rate: 1.0e-3
+      max_learning_rate: 2.0e-3
+      weight_decay: 1.0e-4
+      grad_clip: 5.0
+      output_bias: 0.55
+
+mass:
+  model: two_stage_ridge               # descriptive; the only mass model
+  embedding: auto                      # auto | photo | render
+  inner_seed: 0
+
+physical_properties:
+  voxel_inertia: false                 # true adds the own inertia of each cubic voxel
+
+calibration:
+  coverage: 0.9

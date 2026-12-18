@@ -1,0 +1,521 @@
+{
+ "source": "Calli et al., 'Yale-CMU-Berkeley dataset for robotic manipulation research', IJRR 36(3), 2017, Table 1; cross-checked with Calli et al., IEEE RAM 2015 (arXiv:1502.03143), Table II. Transcribed by hand from the published tables.",
+ "note": "Weighed masses in grams; instrument and uncertainty are not stated in the papers. When the two tables disagree the IJRR 2017 value is used.",
+ "objects": {
+  "001_chips_can": {
+   "mass_g": 205,
+   "ijrr2017_g": 205,
+   "ram2015_g": 205,
+   "status": "both tables agree"
+  },
+  "002_master_chef_can": {
+   "mass_g": 414,
+   "ijrr2017_g": 414,
+   "ram2015_g": 414,
+   "status": "both tables agree"
+  },
+  "003_cracker_box": {
+   "mass_g": 411,
+   "ijrr2017_g": 411,
+   "ram2015_g": 453,
+   "status": "tables disagree (object replaced or re-weighed); IJRR 2017 value used, it describes the scanned set"
+  },
+  "004_sugar_box": {
+   "mass_g": 514,
+   "ijrr2017_g": 514,
+   "ram2015_g": 514,
+   "status": "both tables agree"
+  },
+  "005_tomato_soup_can": {
+   "mass_g": 349,
+   "ijrr2017_g": 349,
+   "ram2015_g": 349,
+   "status": "both tables agree"
+  },
+  "006_mustard_bottle": {
+   "mass_g": 603,
+   "ijrr2017_g": 603,
+   "ram2015_g": 431,
+   "status": "tables disagree (object replaced or re-weighed); IJRR 2017 value used, it describes the scanned set"
+  },
+  "007_tuna_fish_can": {
+   "mass_g": 171,
+   "ijrr2017_g": 171,
+   "ram2015_g": 171,
+   "status": "both tables agree"
+  },
+  "008_pudding_box": {
+   "mass_g": 187,
+   "ijrr2017_g": 187,
+   "ram2015_g": 187,
+   "status": "both tables agree"
+  },
+  "009_gelatin_box": {
+   "mass_g": 97,
+   "ijrr2017_g": 97,
+   "ram2015_g": 97,
+   "status": "both tables agree"
+  },
+  "010_potted_meat_can": {
+   "mass_g": 370,
+   "ijrr2017_g": 370,
+   "ram2015_g": 370,
+   "status": "both tables agree"
+  },
+  "011_banana": {
+   "mass_g": 66,
+   "ijrr2017_g": 66,
+   "ram2015_g": 66,
+   "status": "both tables agree"
+  },
+  "012_strawberry": {
+   "mass_g": 18,
+   "ijrr2017_g": 18,
+   "ram2015_g": 18,
+   "status": "both tables agree"
+  },
+  "013_apple": {
+   "mass_g": 68,
+   "ijrr2017_g": 68,
+   "ram2015_g": 68,
+   "status": "both tables agree"
+  },
+  "014_lemon": {
+   "mass_g": 29,
+   "ijrr2017_g": 29,
+   "ram2015_g": 29,
+   "status": "both tables agree"
+  },
+  "015_peach": {
+   "mass_g": 33,
+   "ijrr2017_g": 33,
+   "ram2015_g": 33,
+   "status": "both tables agree"
+  },
+  "016_pear": {
+   "mass_g": 49,
+   "ijrr2017_g": 49,
+   "ram2015_g": 49,
+   "status": "both tables agree"
+  },
+  "017_orange": {
+   "mass_g": 47,
+   "ijrr2017_g": 47,
+   "ram2015_g": 47,
+   "status": "both tables agree"
+  },
+  "018_plum": {
+   "mass_g": 25,
+   "ijrr2017_g": 25,
+   "ram2015_g": 25,
+   "status": "both tables agree"
+  },
+  "019_pitcher_base": {
+   "mass_g": 178,
+   "ijrr2017_g": 178,
+   "ram2015_g": 178,
+   "status": "both tables agree"
+  },
+  "021_bleach_cleanser": {
+   "mass_g": 1131,
+   "ijrr2017_g": 1131,
+   "status": "IJRR 2017 only"
+  },
+  "022_windex_bottle": {
+   "mass_g": 1022,
+   "ijrr2017_g": 1022,
+   "ram2015_g": 1022,
+   "status": "both tables agree"
+  },
+  "023_wine_glass": {
+   "mass_g": 133,
+   "ijrr2017_g": 133,
+   "ram2015_g": 133,
+   "status": "both tables agree"
+  },
+  "024_bowl": {
+   "mass_g": 147,
+   "ijrr2017_g": 147,
+   "ram2015_g": 147,
+   "status": "both tables agree"
+  },
+  "025_mug": {
+   "mass_g": 118,
+   "ijrr2017_g": 118,
+   "ram2015_g": 118,
+   "status": "both tables agree"
+  },
+  "026_sponge": {
+   "mass_g": 6.2,
+   "ijrr2017_g": 6.2,
+   "ram2015_g": 6.2,
+   "status": "both tables agree"
+  },
+  "027-skillet": {
+   "mass_g": 950,
+   "ijrr2017_g": 950,
+   "ram2015_g": 950,
+   "status": "both tables agree"
+  },
+  "028_skillet_lid": {
+   "mass_g": 652,
+   "ijrr2017_g": 652,
+   "ram2015_g": 652,
+   "status": "both tables agree"
+  },
+  "029_plate": {
+   "mass_g": 279,
+   "ijrr2017_g": 279,
+   "ram2015_g": 279,
+   "status": "both tables agree"
+  },
+  "030_fork": {
+   "mass_g": 34,
+   "ijrr2017_g": 34,
+   "ram2015_g": 34,
+   "status": "both tables agree"
+  },
+  "031_spoon": {
+   "mass_g": 30,
+   "ijrr2017_g": 30,
+   "ram2015_g": 30,
+   "status": "both tables agree"
+  },
+  "032_knife": {
+   "mass_g": 31,
+   "ijrr2017_g": 31,
+   "ram2015_g": 31,
+   "status": "both tables agree"
+  },
+  "033_spatula": {
+   "mass_g": 51.5,
+   "ijrr2017_g": 51.5,
+   "ram2015_g": 105,
+   "status": "tables disagree (object replaced or re-weighed); IJRR 2017 value used, it describes the scanned set"
+  },
+  "035_power_drill": {
+   "mass_g": 895,
+   "ijrr2017_g": 895,
+   "ram2015_g": 895,
+   "status": "both tables agree"
+  },
+  "036_wood_block": {
+   "mass_g": 729,
+   "ijrr2017_g": 729,
+   "ram2015_g": 638,
+   "status": "tables disagree (object replaced or re-weighed); IJRR 2017 value used, it describes the scanned set"
+  },
+  "037_scissors": {
+   "mass_g": 82,
+   "ijrr2017_g": 82,
+   "ram2015_g": 82,
+   "status": "both tables agree"
+  },
+  "038_padlock": {
+   "mass_g": 304,
+   "ijrr2017_g": 304,
+   "ram2015_g": 208,
+   "status": "tables disagree (object replaced or re-weighed); IJRR 2017 value used, it describes the scanned set"
+  },
+  "039_key": {
+   "mass_g": 10.1,
+   "ijrr2017_g": 10.1,
+   "ram2015_g": 6,
+   "status": "tables disagree (object replaced or re-weighed); IJRR 2017 value used, it describes the scanned set"
+  },
+  "040_large_marker": {
+   "mass_g": 15.8,
+   "ijrr2017_g": 15.8,
+   "ram2015_g": 16,
+   "status": "both tables agree"
+  },
+  "041_small_marker": {
+   "mass_g": 8.2,
+   "ijrr2017_g": 8.2,
+   "ram2015_g": 8.3,
+   "status": "both tables agree"
+  },
+  "042_adjustable_wrench": {
+   "mass_g": 252,
+   "ijrr2017_g": 252,
+   "ram2015_g": 247,
+   "status": "both tables agree"
+  },
+  "043_phillips_screwdriver": {
+   "mass_g": 97,
+   "ijrr2017_g": 97,
+   "ram2015_g": 70,
+   "status": "tables disagree (object replaced or re-weighed); IJRR 2017 value used, it describes the scanned set"
+  },
+  "044_flat_screwdriver": {
+   "mass_g": 98.4,
+   "ijrr2017_g": 98.4,
+   "ram2015_g": 70,
+   "status": "tables disagree (object replaced or re-weighed); IJRR 2017 value used, it describes the scanned set"
+  },
+  "046_plastic_bolt": {
+   "mass_g": 3.6,
+   "ijrr2017_g": 3.6,
+   "status": "IJRR 2017 only"
+  },
+  "047_plastic_nut": {
+   "mass_g": 1,
+   "ijrr2017_g": 1,
+   "status": "IJRR 2017 only"
+  },
+  "048_hammer": {
+   "mass_g": 665,
+   "ijrr2017_g": 665,
+   "ram2015_g": 688,
+   "status": "tables disagree (object replaced or re-weighed); IJRR 2017 value used, it describes the scanned set"
+  },
+  "049_small_clamp": {
+   "mass_g": 19.2,
+   "ijrr2017_g": 19.2,
+   "ram2015_g": 30,
+   "status": "tables disagree (object replaced or re-weighed); IJRR 2017 value used, it describes the scanned set"
+  },
+  "050_medium_clamp": {
+   "mass_g": 59,
+   "ijrr2017_g": 59,
+   "ram2015_g": 59,
+   "status": "both tables agree"
+  },
+  "051_large_clamp": {
+   "mass_g": 125,
+   "ijrr2017_g": 125,
+   "ram2015_g": 125,
+   "status": "both tables agree"
+  },
+  "052_extra_large_clamp": {
+   "mass_g": 202,
+   "ijrr2017_g": 202,
+   "ram2015_g": 202,
+   "status": "both tables agree"
+  },
+  "053_mini_soccer_ball": {
+   "mass_g": 123,
+   "ijrr2017_g": 123,
+   "status": "IJRR 2017 only"
+  },
+  "054_softball": {
+   "mass_g": 191,
+   "ijrr2017_g": 191,
+   "ram2015_g": 191,
+   "status": "both tables agree"
+  },
+  "055_baseball": {
+   "mass_g": 148,
+   "ijrr2017_g": 148,
+   "status": "IJRR 2017 only"
+  },
+  "056_tennis_ball": {
+   "mass_g": 58,
+   "ram2015_g": 58,
+   "status": "RAM 2015 only; the IJRR 2017 table rows for IDs 56-77 repeat values of other rows (misprint) and are not used"
+  },
+  "057_racquetball": {
+   "mass_g": 41,
+   "ram2015_g": 41,
+   "status": "RAM 2015 only; the IJRR 2017 table rows for IDs 56-77 repeat values of other rows (misprint) and are not used"
+  },
+  "058_golf_ball": {
+   "mass_g": 46,
+   "ram2015_g": 46,
+   "status": "RAM 2015 only; the IJRR 2017 table rows for IDs 56-77 repeat values of other rows (misprint) and are not used"
+  },
+  "059_chain": {
+   "mass_g": null,
+   "status": "no reliable mass (IJRR 2017 row misprinted, absent from RAM 2015)"
+  },
+  "061_foam_brick": {
+   "mass_g": 28,
+   "ram2015_g": 28,
+   "status": "RAM 2015 only; the IJRR 2017 table rows for IDs 56-77 repeat values of other rows (misprint) and are not used"
+  },
+  "062_dice": {
+   "mass_g": null,
+   "status": "no reliable mass (IJRR 2017 row misprinted, absent from RAM 2015)"
+  },
+  "063-a_marbles": {
+   "mass_g": null,
+   "status": "composite set: no per-piece mass in either paper"
+  },
+  "063-b_marbles": {
+   "mass_g": null,
+   "status": "composite set: no per-piece mass in either paper"
+  },
+  "063-c_marbles": {
+   "mass_g": null,
+   "status": "composite set: no per-piece mass in either paper"
+  },
+  "063-d_marbles": {
+   "mass_g": null,
+   "status": "composite set: no per-piece mass in either paper"
+  },
+  "063-e_marbles": {
+   "mass_g": null,
+   "status": "composite set: no per-piece mass in either paper"
+  },
+  "063-f_marbles": {
+   "mass_g": null,
+   "status": "composite set: no per-piece mass in either paper"
+  },
+  "065-a_cups": {
+   "mass_g": null,
+   "status": "composite set: no per-piece mass in either paper"
+  },
+  "065-b_cups": {
+   "mass_g": null,
+   "status": "composite set: no per-piece mass in either paper"
+  },
+  "065-c_cups": {
+   "mass_g": null,
+   "status": "composite set: no per-piece mass in either paper"
+  },
+  "065-d_cups": {
+   "mass_g": null,
+   "status": "composite set: no per-piece mass in either paper"
+  },
+  "065-e_cups": {
+   "mass_g": null,
+   "status": "composite set: no per-piece mass in either paper"
+  },
+  "065-f_cups": {
+   "mass_g": null,
+   "status": "composite set: no per-piece mass in either paper"
+  },
+  "065-g_cups": {
+   "mass_g": null,
+   "status": "composite set: no per-piece mass in either paper"
+  },
+  "065-h_cups": {
+   "mass_g": null,
+   "status": "composite set: no per-piece mass in either paper"
+  },
+  "065-i_cups": {
+   "mass_g": null,
+   "status": "composite set: no per-piece mass in either paper"
+  },
+  "065-j_cups": {
+   "mass_g": null,
+   "status": "composite set: no per-piece mass in either paper"
+  },
+  "070-a_colored_wood_blocks": {
+   "mass_g": null,
+   "status": "composite set: no per-piece mass in either paper"
+  },
+  "070-b_colored_wood_blocks": {
+   "mass_g": null,
+   "status": "composite set: no per-piece mass in either paper"
+  },
+  "071_nine_hole_peg_test": {
+   "mass_g": null,
+   "status": "no reliable mass (IJRR 2017 row misprinted, absent from RAM 2015)"
+  },
+  "072-a_toy_airplane": {
+   "mass_g": null,
+   "status": "composite set: no per-piece mass in either paper"
+  },
+  "072-b_toy_airplane": {
+   "mass_g": null,
+   "status": "composite set: no per-piece mass in either paper"
+  },
+  "072-c_toy_airplane": {
+   "mass_g": null,
+   "status": "composite set: no per-piece mass in either paper"
+  },
+  "072-d_toy_airplane": {
+   "mass_g": null,
+   "status": "composite set: no per-piece mass in either paper"
+  },
+  "072-e_toy_airplane": {
+   "mass_g": null,
+   "status": "composite set: no per-piece mass in either paper"
+  },
+  "072-f_toy_airplane": {
+   "mass_g": null,
+   "status": "composite set: no per-piece mass in either paper"
+  },
+  "072-g_toy_airplane": {
+   "mass_g": null,
+   "status": "composite set: no per-piece mass in either paper"
+  },
+  "072-h_toy_airplane": {
+   "mass_g": null,
+   "status": "composite set: no per-piece mass in either paper"
+  },
+  "072-i_toy_airplane": {
+   "mass_g": null,
+   "status": "composite set: no per-piece mass in either paper"
+  },
+  "072-j_toy_airplane": {
+   "mass_g": null,
+   "status": "composite set: no per-piece mass in either paper"
+  },
+  "072-k_toy_airplane": {
+   "mass_g": null,
+   "status": "composite set: no per-piece mass in either paper"
+  },
+  "073-a_lego_duplo": {
+   "mass_g": null,
+   "status": "composite set: no per-piece mass in either paper"
+  },
+  "073-b_lego_duplo": {
+   "mass_g": null,
+   "status": "composite set: no per-piece mass in either paper"
+  },
+  "073-c_lego_duplo": {
+   "mass_g": null,
+   "status": "composite set: no per-piece mass in either paper"
+  },
+  "073-d_lego_duplo": {
+   "mass_g": null,
+   "status": "composite set: no per-piece mass in either paper"
+  },
+  "073-e_lego_duplo": {
+   "mass_g": null,
+   "status": "composite set: no per-piece mass in either paper"
+  },
+  "073-f_lego_duplo": {
+   "mass_g": null,
+   "status": "composite set: no per-piece mass in either paper"
+  },
+  "073-g_lego_duplo": {
+   "mass_g": null,
+   "status": "composite set: no per-piece mass in either paper"
+  },
+  "073-h_lego_duplo": {
+   "mass_g": null,
+   "status": "composite set: no per-piece mass in either paper"
+  },
+  "073-i_lego_duplo": {
+   "mass_g": null,
+   "status": "composite set: no per-piece mass in either paper"
+  },
+  "073-j_lego_duplo": {
+   "mass_g": null,
+   "status": "composite set: no per-piece mass in either paper"
+  },
+  "073-k_lego_duplo": {
+   "mass_g": null,
+   "status": "composite set: no per-piece mass in either paper"
+  },
+  "073-l_lego_duplo": {
+   "mass_g": null,
+   "status": "composite set: no per-piece mass in either paper"
+  },
+  "073-m_lego_duplo": {
+   "mass_g": null,
+   "status": "composite set: no per-piece mass in either paper"
+  },
+  "076_timer": {
+   "mass_g": null,
+   "status": "no reliable mass (IJRR 2017 row misprinted, absent from RAM 2015)"
+  },
+  "077_rubiks_cube": {
+   "mass_g": null,
+   "status": "no reliable mass (IJRR 2017 row misprinted, absent from RAM 2015)"
+  }
+ }
+}

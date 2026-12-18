@@ -1,0 +1,14 @@
+# Synthetic mallet of examples/synthetic_two_material_object.py: handle (cylinder along x) and head (box).
+grid:
+  resolution: 64
+  margin_voxels: 4
+  surface_samples: 300000
+handle:
+  length_m: 0.20
+  radius_m: 0.015
+  density_kg_m3: 700.0
+head:
+  size_m: [0.05, 0.10, 0.06]
+  density_kg_m3: 7850.0
+physical_properties:
+  voxel_inertia: false

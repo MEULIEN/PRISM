@@ -1,0 +1,9 @@
+{
+ "train_folds": [
+  0,
+  2
+ ],
+ "held_out_fold": 1,
+ "n_field_objects": 332,
+ "n_mass_objects": 425
+}

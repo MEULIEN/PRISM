@@ -1,0 +1,113 @@
+# ALLSIDES (CC-BY-4.0). Two Hugging Face repositories are needed, see README "Dataset download":
+#   ALLSIDES/simready-scanned-objects  -> raw_dir        (81 objects, lod01 meshes)
+#   ALLSIDES/ALLSIDES-Dataset-Sample   -> lod04_raw_dir  (100 objects, lod04 meshes; folder usda/)
+name: allsides
+raw_dir: raw/allsides                  # below the data root; <object>/simready_usd/...
+lod04_raw_dir: raw/allsides_sample/usda   # below the data root; <object>/simready_usd/...
+has_photograph: false
+has_density_reference: false
+mass_source: weighed
+n_objects_used: 181
+default_lod: lod01
+# Objects converted from their lod04 mesh (read from lod04_raw_dir when present there).
+lod04_objects:
+  - american_football_N7981FYL4S
+  - angle_grinder_XPD8RJK500
+  - balance_board_BJ2USD8NG9
+  - bamboo_steamer_A0LUXT8FND
+  - baseball_bat_X9AVJ11X67
+  - baseball_glove_WBRJELGAZX
+  - basket_BGNZ83B577
+  - basket_HTE4DW880X
+  - basket_KN6XD9DJXF
+  - beer_stein_K58BL2P1CR
+  - bottle_F0ZUNY3QE7
+  - bottle_holder_SL1NUQC0CF
+  - bowl_NT078XQDLC
+  - bowl_TF0HE6WFDV
+  - bread_DS9TX9P1K4
+  - bucket_RMK5F7MQ4A
+  - candle_9PKUUAL7E9
+  - candle_holder_E93SQV1QGZ
+  - candle_holder_SNKC75LXJM
+  - canister_KAH2U6V9HR
+  - clamp_KB0ACUFTEA
+  - computer_mouse_62RQ5CXV0E
+  - computer_mouse_RA1WZP0WQD
+  - crate_BEALL3ACW9
+  - cultivator_FQDRBWXA5P
+  - cutting_board_AHB71DZA1V
+  - cutting_board_stand_LL30CBKKQH
+  - dartboard_SLXRSTZD87
+  - dish_rack_RHVLDJ6WJF
+  - diya_9QY58Q4Q37
+  - dollhouse_ME3NFCEXE0
+  - drill_BK8SS40HVC
+  - drone_0SDU0DKMY8
+  - drum_YK08LSWKEY
+  - dumbbell_XEAQ9WKHV5
+  - earth_anchor_G506JN2HVC
+  - electronics_housing_1TE8ABXGGQ
+  - electronics_housing_EDACZNQP43
+  - electronics_housing_XUFCAJ0SZU
+  - espresso_machine_9F7J98S42H
+  - figurine_1F2FH7DEVB
+  - flowerpot_66GY3SZFMM
+  - football_2KG2ZPDKL5
+  - football_MSK26TUZZ1
+  - footstool_RP2B4ZW65H
+  - garden_hose_SHLU88LKAQ
+  - garden_knife_XP4Y9V5CX4
+  - glue_stick_VQWYVUEH7G
+  - hammer_H3PAUFHVS0
+  - hammer_RGRQEJXS73
+  - hex_key_1AKVCV230C
+  - hiking_boot_LG90HHKJTE
+  - inline_skate_LBG6PXD726
+  - jar_2CKZZHE3PV
+  - jar_90FNUFR9Q8
+  - jar_BEF6YKL0ZG
+  - jewelry_box_SGK1UHE4LG
+  - keyboard_RWQUDEXR5K
+  - kickboard_RB7XELPVRN
+  - lantern_UZSY98QSLU
+  - lantern_V2MUK9DSFY
+  - lemon_8SUCD6125H
+  - lid_KRPSQZF6KB
+  - lid_U9EY373VTP
+  - loudspeaker_PPKLZ6T45S
+  - loudspeaker_PQA3KPMNMF
+  - metal_file_9L21JN6EYZ
+  - mug_A07RDPW843
+  - pencil_holder_YGGQ5HMEAX
+  - picture_frame_L1UFDSSE32
+  - pill_organizer_K7FK3KXMAA
+  - plasterer_s_float_MJZP3PUHJ5
+  - plate_1ZM0P4LT9E
+  - pumpkin_3Y5K0UD5RV
+  - racket_YHBWZE7YQX
+  - rain_boot_ER8DTMPQ1V
+  - rolling_pin_9LNJA6WJF4
+  - rope_6SWQTUP4K1
+  - sausage_2H8HNDTZ0M
+  - scoop_TRS2RTH92B
+  - screwdriver_ACRDFC9GTW
+  - sculpture_LG0FJLLVH2
+  - sheath_Y45F8UV360
+  - shoe_C6JSCY4WY0
+  - shoe_F7ECNMNBUV
+  - shovel_A8JSJ1UQ6H
+  - skull_LGZH8Q6ER6
+  - soap_dish_VUQBRFBVHR
+  - spatula_MBNE9C9KBU
+  - stone_tile_KQKG74NK1J
+  - table_tennis_racket_3BBQBK5EWT
+  - toolbox_T8Y8DPBHBJ
+  - toolbox_ZDV32XTX1D
+  - toy_block_6MPL7NVFVU
+  - tray_6AWEKYX8G1
+  - wall_bracket_P4HJJL626L
+  - whisk_6AEQWK7XYL
+  - wooden_spoon_TNYBL05JJZ
+  - writing_slate_8C4YBEMDN9
+  - zucchini_AFDYFXBMAS
